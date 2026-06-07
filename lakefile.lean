@@ -1,8 +1,7 @@
 import Lake
 open Lake DSL
 
-package «xlade-lean-sandbox» where
-  name := "xlade-lean-sandbox"
+package «exp-004-project-proof-1» where
 
 lean_lib «Proofs» where
   roots := #[`Proofs.Basic]
